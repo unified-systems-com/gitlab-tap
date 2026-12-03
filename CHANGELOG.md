@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.0](https://github.com/unified-systems-com/gitlab-tap/compare/v0.1.3...v0.2.0) (2026-12-03)
+
+
+### ⚠ BREAKING CHANGES
+
+* requires tap 0.6.4, identity_core 0.2.0 and aws_core 0.10.3. The pre-0.6 migration chain is replaced by 0001_baseline, so a database migrated on the old chain must be reloaded.
+* move onto tap v0.6.4: floor, workflow pins, dependency pins
+
+### Features
+
+* move onto tap v0.6.4: floor, workflow pins, dependency pins ([ee3d600](https://github.com/unified-systems-com/gitlab-tap/commit/ee3d6009437ed94ebc76e84632d91e3be7b61e52))
+* reset the schema to one 0001_baseline generated against tap v0.6.4 ([70be3b2](https://github.com/unified-systems-com/gitlab-tap/commit/70be3b2ae8aa1a5bb591eca12c8ee12ad6787fc0))
+
 ## [0.1.3](https://github.com/unified-systems-com/gitlab-tap/compare/v0.1.2...v0.1.3) (2026-11-25)
 
 
