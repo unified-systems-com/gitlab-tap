@@ -21,6 +21,12 @@ FedRAMP 20x operator governs, with a `/gitlab` page per instance.
 `specs/spec-gitlab-v0.md` (the requirements) and `specs/corpus-gitlab.md` (why each type and edge exists,
 what was rejected, and the pinned sources).
 
+## Requires
+
+tap v0.6.4 or later (`requires_tap = ">=0.6.4"`), identity_core v0.2.0 or later and aws_core v0.10.3 or later
+(with the computing_core it depends on). The schema is one `0001_baseline` generated against v0.6.4; the
+pre-0.6 migration chain is gone, so an install from before the 0.6 reset is reloaded rather than migrated.
+
 ## Stand it up
 
 From a TAP core checkout:
