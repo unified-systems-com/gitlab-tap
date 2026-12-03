@@ -1,7 +1,7 @@
 {
   "metadata": {
     "grift_version": "1",
-    "spine_version": 1,
+    "spine_version": 2,
     "type_versions": {
       "AUTHENTICATES_AS_RUNNER__gitlab": 1,
       "AUTHENTICATES_VIA_PROVIDER__gitlab": 1,
@@ -26,7 +26,7 @@
       "aws_core__aws_rds_instance": 1,
       "aws_core__aws_s3_bucket": 1,
       "aws_core__aws_secrets_manager_secret": 1,
-      "batch": 1,
+      "batch": 2,
       "gitlab__gitaly_node": 1,
       "gitlab__gitlab_component": 1,
       "gitlab__gitlab_instance": 1,
