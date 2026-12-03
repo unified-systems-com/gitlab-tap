@@ -45,8 +45,9 @@ def test_person_link_is_declared() -> None:
     assert declared == {(HELD, HUMAN)}
     manifest = tomllib.loads((PKG / "tap-plugin.toml").read_text())
     deps = {d["slug"]: d for d in manifest.get("depends_on", [])}
-    # The floor is the first identity_core release that ships identity_core__human.
-    assert deps["identity_core"].get("min_version") == "0.1.3"
+    # The floor is identity_core's first release on the tap 0.6.0 reset (0.1.3 first shipped
+    # identity_core__human; every 0.1.x carries a pre-reset chain tap 0.6 refuses).
+    assert deps["identity_core"].get("min_version") == "0.2.0"
 
 
 @pytest.mark.django_db
