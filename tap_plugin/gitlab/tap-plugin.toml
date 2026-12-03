@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.1.3" # x-release-please-version
+plugin_version = "0.2.0" # x-release-please-version
 requires_tap = ">=0.6.4"  # 0001_baseline was generated from the models against tap v0.6.4 and depends on its tap_grid chain; 0.6.0 reset every migration chain to one baseline and its schema floor preflight refuses a pre-reset chain; 0.6.4 is the release this plugin CI-tests and pins its workflows to, and the floor of aws_core 0.10.3
 slug = "gitlab"
 name = "TAP GitLab"
