@@ -1,6 +1,6 @@
 manifest_version = "0"
 plugin_version = "0.2.0" # x-release-please-version
-requires_tap = ">=0.6.4"  # 0001_baseline was generated from the models against tap v0.6.4 and depends on its tap_grid chain; 0.6.0 reset every migration chain to one baseline and its schema floor preflight refuses a pre-reset chain; 0.6.4 is the release this plugin CI-tests and pins its workflows to, and the floor of aws_core 0.10.3
+requires_tap = ">=0.7.0"  # 0001_baseline was generated from the models against tap v0.6.4 and depends on its tap_grid chain; 0.6.0 reset every migration chain to one baseline and its schema floor preflight refuses a pre-reset chain; 0.6.4 is the release this plugin CI-tests and pins its workflows to, and the floor of aws_core 0.10.3
 slug = "gitlab"
 name = "TAP GitLab"
 description = "GitLab as grid vocabulary: a small self-managed GitLab as deployed (its components, Gitaly, runners and what they run on and store to) and the objects a FedRAMP operator governs in it (groups, projects, users, runners, protected branches and environments, CI/CD variables, keys and tokens, sign-in providers, audit streams), with a /gitlab page per instance."
@@ -80,4 +80,4 @@ gitlab_page = "grift/gitlab-page.grift.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure (identity_core, aws_core and its computing_core, pinned) + self, credential-free, network only to install the pins. The consumer flips self to editable."
-sha256 = "a896f306804af998ff7833e1218f31b3ba13baa87ad861c8c126a17d17910a7c"
+sha256 = "78490a5f730fd26f873cf9c4cc2f8a3d215a623b19c77f49cf2b7ef8d5128000"
