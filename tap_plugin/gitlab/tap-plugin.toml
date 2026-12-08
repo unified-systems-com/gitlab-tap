@@ -1,6 +1,6 @@
 manifest_version = "0"
 plugin_version = "0.2.0" # x-release-please-version
-requires_tap = ">=0.6.4"  # 0001_baseline was generated from the models against tap v0.6.4 and depends on its tap_grid chain; 0.6.0 reset every migration chain to one baseline and its schema floor preflight refuses a pre-reset chain; 0.6.4 is the release this plugin CI-tests and pins its workflows to, and the floor of aws_core 0.10.3
+requires_tap = ">=0.7.1"  # the fleet floor (tap#1760) and the boot-record identity block (tap#1759); 0.7.1 is the release this plugin CI-tests and pins its workflows to, and the floor of identity_core 0.2.1 and aws_core 0.10.5. 0001_baseline was generated from the models against tap v0.6.4 and depends on its tap_grid chain (0002_identity_lock), which 0.7.1 still ships; 0.6.0 reset every migration chain to one baseline and its schema floor preflight refuses a pre-reset chain
 slug = "gitlab"
 name = "TAP GitLab"
 description = "GitLab as grid vocabulary: a small self-managed GitLab as deployed (its components, Gitaly, runners and what they run on and store to) and the objects a FedRAMP operator governs in it (groups, projects, users, runners, protected branches and environments, CI/CD variables, keys and tokens, sign-in providers, audit streams), with a /gitlab page per instance."
@@ -9,8 +9,8 @@ description = "GitLab as grid vocabulary: a small self-managed GitLab as deploye
 # trusts (TRUSTS_ISSUER__identity_core) and the human an account is held by (HELD_BY_HUMAN__identity_core); aws_core owns the load-balancer edge the /gitlab page's ingress
 # scene search names (ROUTES_TRAFFIC__aws_core). This plugin's own edges leave the AWS side open.
 depends_on = [
-    { slug = "identity_core", min_version = "0.2.0", note = "Vocabulary dependency (0.2.0 is identity_core's first release on the 0.6.0 reset; earlier ones carry a pre-reset chain that tap 0.6 refuses): an OIDC sign-in provider trusts an identity_core__oidc_issuer through identity_core's TRUSTS_ISSUER edge (req-gitlab-edges-application), and gitlab__gitlab_user declares HELD_BY_HUMAN__identity_core to identity_core__human, the one person every system's account resolves to (req-gitlab-person-link)." },
-    { slug = "aws_core", min_version = "0.10.3", note = "Vocabulary dependency (0.10.0 is aws_core's 0.6.0 reset release; 0.10.3 is the first whose collectors report through the 0.6.4 run report, so the first that loads beside tap 0.6.4): the /gitlab page's ingress search names ROUTES_TRAFFIC__aws_core (a load balancer routing to a GitLab component), and the page draws aws_core nodes that GitLab processes run on and store to (req-gitlab-page)." },
+    { slug = "identity_core", min_version = "0.2.1", note = "Vocabulary dependency (0.2.0 is identity_core's first release on the 0.6.0 reset; earlier ones carry a pre-reset chain that tap 0.6 refuses; 0.2.1 is its v0.7.1-floor release (identity-core-tap PR 62, tap#1760), which this plugin's own floor follows): an OIDC sign-in provider trusts an identity_core__oidc_issuer through identity_core's TRUSTS_ISSUER edge (req-gitlab-edges-application), and gitlab__gitlab_user declares HELD_BY_HUMAN__identity_core to identity_core__human, the one person every system's account resolves to (req-gitlab-person-link)." },
+    { slug = "aws_core", min_version = "0.10.5", note = "Vocabulary dependency (0.10.0 is aws_core's 0.6.0 reset release; 0.10.3 is the first whose collectors report through the 0.6.4 run report, so the first that loads beside tap 0.6.4; 0.10.5 is its v0.7.1-floor release (aws-core-tap PR 338, tap#1760), which this plugin's own floor follows): the /gitlab page's ingress search names ROUTES_TRAFFIC__aws_core (a load balancer routing to a GitLab component), and the page draws aws_core nodes that GitLab processes run on and store to (req-gitlab-page)." },
 ]
 
 # Pure Python, no dependencies, no crypto (spec-fips.md, req-tap-plugin-manifest-v0-fips).
@@ -80,4 +80,4 @@ gitlab_page = "grift/gitlab-page.grift.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure (identity_core, aws_core and its computing_core, pinned) + self, credential-free, network only to install the pins. The consumer flips self to editable."
-sha256 = "a896f306804af998ff7833e1218f31b3ba13baa87ad861c8c126a17d17910a7c"
+sha256 = "643520233e45ef5131d09e5b3618a539c7361714148823ab479531f4459dbb66"
