@@ -23,7 +23,7 @@ what was rejected, and the pinned sources).
 
 ## Requires
 
-tap v0.6.4 or later (`requires_tap = ">=0.6.4"`), identity_core v0.2.0 or later and aws_core v0.10.3 or later
+tap v0.7.1 or later (`requires_tap = ">=0.7.1"`), identity_core v0.2.1 or later and aws_core v0.10.5 or later
 (with the computing_core it depends on). The schema is one `0001_baseline` generated against v0.6.4; the
 pre-0.6 migration chain is gone, so an install from before the 0.6 reset is reloaded rather than migrated.
 
