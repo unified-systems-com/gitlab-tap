@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.2.0" # x-release-please-version
+plugin_version = "0.2.1" # x-release-please-version
 requires_tap = ">=0.7.1"  # the fleet floor (tap#1760) and the boot-record identity block (tap#1759); 0.7.1 is the release this plugin CI-tests and pins its workflows to, and the floor of identity_core 0.2.1 and aws_core 0.10.5. 0001_baseline was generated from the models against tap v0.6.4 and depends on its tap_grid chain (0002_identity_lock), which 0.7.1 still ships; 0.6.0 reset every migration chain to one baseline and its schema floor preflight refuses a pre-reset chain
 slug = "gitlab"
 name = "TAP GitLab"
@@ -80,4 +80,4 @@ gitlab_page = "grift/gitlab-page.grift.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure (identity_core, aws_core and its computing_core, pinned) + self, credential-free, network only to install the pins. The consumer flips self to editable."
-sha256 = "643520233e45ef5131d09e5b3618a539c7361714148823ab479531f4459dbb66"
+sha256 = "8b86afdf991bc7d58ee25d134323f5e1a53886ff2a360928a4b5347678a91bbf"
