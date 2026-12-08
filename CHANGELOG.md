@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/unified-systems-com/gitlab-tap/compare/v0.2.0...v0.2.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* raise the tap floor to v0.7.1, identity_core 0.2.1, aws_core 0.10.5 (tap[#1760](https://github.com/unified-systems-com/gitlab-tap/issues/1760)) ([366e8fc](https://github.com/unified-systems-com/gitlab-tap/commit/366e8fcac459b7f2d8d59560324b2eb9ed6d3023))
+* raise the tap floor to v0.7.1, identity_core 0.2.1, aws_core 0.10.5 (tap[#1760](https://github.com/unified-systems-com/gitlab-tap/issues/1760)) ([125faa3](https://github.com/unified-systems-com/gitlab-tap/commit/125faa3b2286c64e129f882bf0dde543a8c3185a))
+
 ## [0.2.0](https://github.com/unified-systems-com/gitlab-tap/compare/v0.1.3...v0.2.0) (2026-12-03)
 
 
