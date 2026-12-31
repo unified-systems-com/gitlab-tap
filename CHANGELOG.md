@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.3.0](https://github.com/unified-systems-com/gitlab-tap/compare/v0.2.1...v0.3.0) (2026-12-31)
+
+
+### ⚠ BREAKING CHANGES
+
+* needs tap 0.10.0-rc.1 or later and a fresh grid.
+
+### Bug Fixes
+
+* run on tap 0.10 ([69f2cb5](https://github.com/unified-systems-com/gitlab-tap/commit/69f2cb51f7cdd6527cd38ecf70de8eb7c044978b))
+
+
+### Documentation
+
+* **spec:** state the aws_core floor as 0.12.1 ([ca6c055](https://github.com/unified-systems-com/gitlab-tap/commit/ca6c055bdafdaa07e80f9fe807da9e6dee97b5aa))
+
 ## [0.2.1](https://github.com/unified-systems-com/gitlab-tap/compare/v0.2.0...v0.2.1) (2026-12-08)
 
 
