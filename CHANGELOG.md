@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/unified-systems-com/gitlab-tap/compare/v0.3.0...v0.3.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* require tap 0.10.0 ([4002659](https://github.com/unified-systems-com/gitlab-tap/commit/4002659d0f52801083074adec680b4f9cd79e813))
+* require tap 0.10.0 ([7d6c467](https://github.com/unified-systems-com/gitlab-tap/commit/7d6c467334c3e4ecfd42e093e06a43b3a37deeab))
+
 ## [0.3.0](https://github.com/unified-systems-com/gitlab-tap/compare/v0.2.1...v0.3.0) (2026-12-31)
 
 
