@@ -15,8 +15,8 @@
         "source": {
           "type": "git",
           "url": "https://github.com/unified-systems-com/identity-core-tap",
-          "rev": "v0.3.0",
-          "commit": "8f77a10c19c89c20b67cb742fa6606713b4a4cb2"
+          "rev": "v0.3.1",
+          "commit": "662971ae545ac8ada3479fe031005b829bcd199b"
         }
       },
       {
@@ -25,8 +25,8 @@
         "source": {
           "type": "git",
           "url": "https://github.com/unified-systems-com/computing-core-tap",
-          "rev": "v0.18.0",
-          "commit": "66f81fe532b991ac6ebaa2c79b1322156a923574"
+          "rev": "v0.18.1",
+          "commit": "f77364717abcf014d40852b27a463f58afefed4d"
         }
       },
       {
@@ -35,8 +35,8 @@
         "source": {
           "type": "git",
           "url": "https://github.com/unified-systems-com/aws-core-tap",
-          "rev": "v0.12.1",
-          "commit": "0be6469794a1465c59404e71a2c816367b74d14d"
+          "rev": "v0.12.2",
+          "commit": "68629427c35d0e8a234bc36f0853d0915c2c0112"
         }
       },
       {
